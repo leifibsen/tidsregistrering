@@ -127159,7 +127159,7 @@ return s?B.a20:B.aVJ},
 $S:726}
 A.Ds.prototype={
 K(a){var s=null
-return A.vf(A.D9(s,A.ar(this.c,s,s,s,s,s,s,s),s),new A.aO(B.lE,A.dp(A.b([A.ar(this.d,s,s,s,s,s,s,s),B.ky,A.ar("Version 0.6.2 (261212d)",s,s,s,A.K(a).ok.Q,s,s,s)],t.p),B.bP,B.ac,B.ar,0,B.aG),s),s,s)}}
+return A.vf(A.D9(s,A.ar(this.c,s,s,s,s,s,s,s),s),new A.aO(B.lE,A.dp(A.b([A.ar(this.d,s,s,s,s,s,s,s),B.ky,A.ar("Version 0.6.2 (261213h)",s,s,s,A.K(a).ok.Q,s,s,s)],t.p),B.bP,B.ac,B.ar,0,B.aG),s),s,s)}}
 A.fU.prototype={}
 A.er.prototype={}
 A.dK.prototype={
@@ -128546,7 +128546,7 @@ K(a){var s=this,r=null,q=A.K(a),p=s.r,o=A.D9(r,B.b9a,r),n=q.ok,m=A.ar("Log ind",
 i=A.b([m,B.ex,l,B.dL,k,B.ex,A.xY(A.ar(j?"Logger ind ...":"Log ind",r,r,r,r,r,r,r),i)],h)
 if(p!=null)B.l.S(i,A.b([B.dL,A.ar(p,r,r,r,A.hm(r,r,q.ax.fy,r,r,r,r,r,r,r,r,r,r,r,r,r,r,!0,r,r,r,r,r,r,r,r),r,r,r)],h))
 i.push(B.ky)
-i.push(A.ar("Version 0.6.2 (261212d)",r,r,r,n.Q,B.fS,r,r))
+i.push(A.ar("Version 0.6.2 (261213h)",r,r,r,n.Q,B.fS,r,r))
 return A.vf(o,A.fP(A.aDh(new A.ez(B.X9,new A.Dk(A.dp(i,B.c8,B.ac,B.ar,0,B.aG),r),r),r,B.lE,r,r,B.b9),r,r),r,r)}}
 A.aOF.prototype={
 $0(){return this.a.r="Udfyld e-mail og adgangskode."},
@@ -128583,7 +128583,7 @@ return A.v($async$Fw,r)},
 aop(a){var s=A.K(a),r=A.K(a),q=this.d
 q===$&&A.a()
 return new A.y4(q,new A.aPy(this,s.ax,r.ok),null,t.uS)},
-K(a){var s=null,r=A.K(a).ok,q=A.D9(s,B.b9e,s),p=this.aop(a),o=A.ar("Tidsregistrering",s,s,s,r.r,s,s,s),n=A.ar("Version 0.6.2 (261212d)",s,s,s,s,s,s,s),m=r.at,l=A.ar("Logget ind som",s,s,s,m,s,s,s),k=$.cK().b
+K(a){var s=null,r=A.K(a).ok,q=A.D9(s,B.b9e,s),p=this.aop(a),o=A.ar("Tidsregistrering",s,s,s,r.r,s,s,s),n=A.ar("Version 0.6.2 (261213h)",s,s,s,s,s,s,s),m=r.at,l=A.ar("Logget ind som",s,s,s,m,s,s,s),k=$.cK().b
 k===$&&A.a()
 k=k.gjK().e.a
 k=k==null?s:k.r
